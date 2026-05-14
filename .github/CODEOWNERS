@@ -1,0 +1,8 @@
+# Финальное ревью по зонам проекта
+*                              @pixeldream-lead
+/docs/narrative/               @pixeldream-narrative
+/game/story/                   @pixeldream-narrative
+/game/characters/              @pixeldream-narrative
+/game/levels/                  @pixeldream-levels
+/game/systems/                 @pixeldream-engineering
+/qa/                           @pixeldream-qa
