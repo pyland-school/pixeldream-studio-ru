@@ -1,4 +1,6 @@
-# Финальное ревью по зонам проекта
+# Пример распределения владельцев кода.
+# После создания реальных GitHub teams замени handles и переименуй файл в CODEOWNERS.
+
 *                              @pixeldream-lead
 /docs/narrative/               @pixeldream-narrative
 /game/story/                   @pixeldream-narrative
